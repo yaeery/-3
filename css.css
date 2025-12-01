@@ -1,0 +1,238 @@
+body {
+  margin: 0;
+  font-family: Arial, sans-serif;
+  line-height: 1.6;
+  color: #fff;
+  background: #000000;
+}
+header {
+  text-align: center;
+  padding: 50px 20px;
+  background: linear-gradient(135deg, #333333 0%, #111111 100%); 
+  color: #fff;
+  border-bottom: 3px solid #555555;
+}
+header h1 {
+  font-size: 2.2em;
+  margin-bottom: 10px;
+}
+header h2 {
+  font-size: 1.2em;
+  font-weight: 400;
+  color: #cccccc;
+}
+#toc {
+  background: #111111;
+  padding: 20px;
+  border-bottom: 2px solid #555555;
+  border-radius: 8px;
+  display: flex;
+  justify-content: center;
+  position: sticky; 
+  top: 0;
+  z-index: 1000;
+}
+#toc ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  gap: 25px;
+  flex-wrap: wrap;
+  justify-content: center;
+}
+#toc a {
+  text-decoration: none;
+  color: #66ccff;
+  font-weight: bold;
+  position: relative;
+  transition: color 0.3s;
+}
+#toc a::after {
+  content: '';
+  display: block;
+  width: 0;
+  height: 3px;
+  background: #99ffff;
+  transition: width 0.3s;
+  position: absolute;
+  bottom: -5px;
+  left: 0;
+}
+#toc a:hover {
+  color: #99ffff;
+}
+#toc a:hover::after {
+  width: 100%;
+}
+main {
+  max-width: 900px;
+  margin: 40px auto;
+  padding: 20px;
+  background: #111111; 
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.5);
+  padding-bottom: 50px;
+}
+section {
+  margin-bottom: 50px;
+}
+section h2 {
+  color: #66ccff;
+  border-bottom: 2px solid #99ffff;
+  padding-bottom: 5px;
+}
+section h3 {
+  color: #99ffff;
+  margin-top: 25px;
+}
+p {
+  color: #dddddd;
+  line-height: 1.8;
+}
+img {
+  max-width: 100%;
+  display: block;
+  margin: 20px 0;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(255,255,255,0.2);
+  transition: transform 0.3s ease;
+}
+img:hover {
+  transform: scale(1.05);
+}
+.video-wrapper iframe {
+  width: 100%;
+  height: 450px;
+  border: none;
+  border-radius: 8px;
+  box-shadow: 0 3px 10px rgba(255,255,255,0.2);
+}
+.references {
+  margin-top: 50px;
+  color: #dddddd;
+}
+.references h2 {
+  color: #66ccff;
+  border-bottom: 2px solid #99ffff;
+  padding-bottom: 5px;
+}
+.references ul {
+  padding-left: 20px;
+}
+.references li {
+  margin-bottom: 10px;
+}
+.references a {
+  color: #66ccff;
+  text-decoration: none;
+}
+.references a:hover {
+  text-decoration: underline;
+}
+
+#vvedenie {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 20px; 
+  padding: 10px;
+}
+
+
+.tech-block {
+  background-color: #1a1a1a; 
+  color: #fff; 
+  padding: 20px;
+  border-radius: 12px;
+  flex: 1 1 220px; 
+  text-align: center; 
+  box-shadow: 0 4px 8px rgba(0,0,0,0.3);
+  transition: all 0.3s ease;
+  cursor: pointer; 
+}
+
+.tech-block:hover {
+  transform: scale(1.05); 
+  background-color: #333333; 
+  box-shadow: 0 6px 12px rgba(0,0,0,0.5); 
+}
+.tech-block-title {
+  width: 100%;
+  text-align: center;
+  color: #fff;
+  background-color: #222; 
+  padding: 15px 10px;
+  border-radius: 10px;
+  margin-bottom: 20px;
+  font-size: 1.2em;
+  font-weight: 500;
+}
+.mini-container {
+  display: flex;
+  flex-direction: row;
+  justify-content: center;
+  align-items: stretch;
+  gap: 20px;
+  flex-wrap: nowrap; 
+  width: 100%;
+  margin-top: 20px;
+}
+
+.mini-block {
+  background: #1e1e1e;
+  color: #ffffff;
+  padding: 25px;
+  text-align: center;
+  border-radius: 12px;
+  width: 250px; 
+  transition: 0.3s ease;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.mini-block:hover {
+  transform: scale(1.05);
+  background: #2a2a2a;
+}
+
+.case-list { 
+  display: flex; 
+  flex-wrap: wrap; 
+  gap: 20px; 
+  justify-content: center; 
+}
+.case-item { 
+  background: #222; 
+  color: #fff; 
+  padding: 20px; 
+  border-radius: 10px; 
+  text-align: center; 
+  flex: 1 1 300px; 
+  transition: 0.3s; 
+}
+.case-item:hover { 
+  background: #333; 
+  transform: scale(1.02); 
+}
+.case-item a { 
+  color: #00f; 
+  text-decoration: underline; 
+  display: block; 
+  margin-top: 10px; 
+}
+
+.credits-section {
+  width: 100%;
+  background-color: #111; 
+  padding: 30px 0;
+}
+
+.credits-text 
+{ 
+  text-align: center; 
+  color: #66ccff;
+  margin-top: 50px; 
+  font-size: 14px; 
+}
+
